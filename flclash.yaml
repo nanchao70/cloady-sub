@@ -15,7 +15,7 @@ dns:
     - https://doh.pub/dns-query
 
 proxies:
-  - name: xray-usw1 剩余约9.9GB 试用到12-06
+  - name: xray-usw1 FREE 剩余约9.9GB
     type: vless
     server: xray-ek07rt6c-workspace-pjz33u.cloady.io
     port: 443
@@ -50,7 +50,7 @@ proxy-groups:
   - name: PROXY
     type: select
     proxies:
-      - xray-usw1 剩余约9.9GB 试用到12-06
+      - xray-usw1 FREE 剩余约9.9GB
       - xray-usw1-2 FREE 剩余约9.94GB
       - DIRECT
 
